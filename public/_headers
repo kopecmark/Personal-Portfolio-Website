@@ -1,0 +1,8 @@
+# Security headers for every file Cloudflare serves. Not published as a file itself.
+# The page has no JavaScript and loads nothing external: only inline CSS and an
+# inline data: favicon. worker-src 'self' lets returning visitors' browsers fetch
+# /sw.js, which removes the old Gatsby service worker.
+/*
+  Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; img-src data:; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
