@@ -1,4 +1,0 @@
-# Temporary: keeps Netlify serving until the Cloudflare cutover, then delete this file.
-[build]
-  publish = "public"
-  command = ""
